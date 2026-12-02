@@ -1,0 +1,18 @@
+[package]
+name = "vnull"
+description = "Blazingly fast LLM inference. Weights optional. Meaning not included."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "vnull"
+path = "src/main.rs"
+
+[dependencies]
+wgpu = "30"
+pollster = "1"
+serde_json = "1"

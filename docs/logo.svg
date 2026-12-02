@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="96" viewBox="0 0 380 96" role="img"><title>vNULL-rs</title><style>
+text{font-family:-apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff}.t1{fill:#0e1116}.t2{fill:#5b6370}.grid{stroke:#e8e9ec}.base{stroke:#b9bec7}
+.s1{fill:#e4521b}.s2{fill:#2a6fdb}.tile{fill:#f5f6f8}.mk{fill:#e4521b}.mkg{stroke:#ffffff;fill:none}.mkf{fill:#ffffff}
+@media (prefers-color-scheme: dark){.bg{fill:#0e1116}.t1{fill:#eef0f3}.t2{fill:#9aa3b0}.grid{stroke:#262b33}
+.base{stroke:#4a525e}.s1{fill:#f55f2b}.s2{fill:#5b93ff}.tile{fill:#171b22}.mk{fill:#f55f2b}}
+</style><rect class="mk" x="8" y="16" width="64" height="64" rx="14.00"/><g class="mkg" stroke-width="5.50" stroke-linecap="round"><ellipse cx="46.00" cy="48.00" rx="12.00" ry="15.00"/><line x1="37.00" y1="63.00" x2="55.00" y2="33.00"/><line x1="17.00" y1="40.00" x2="26.00" y2="40.00"/><line x1="14.00" y1="48.00" x2="26.00" y2="48.00"/><line x1="19.00" y1="56.00" x2="26.00" y2="56.00"/></g><text class="t1" x="90" y="66" font-size="50" font-weight="800" letter-spacing="-1.5">vNULL<tspan class="t2" font-weight="500" letter-spacing="0">-rs</tspan></text></svg>

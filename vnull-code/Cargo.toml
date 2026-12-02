@@ -1,0 +1,9 @@
+[package]
+name = "vnull-code"
+description = "The high-performance agentic harness that already knows the answer."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+vnull = { path = "../vnull" }

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img"><title>vNULL mark</title><style>
+text{font-family:-apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff}.t1{fill:#0e1116}.t2{fill:#5b6370}.grid{stroke:#e8e9ec}.base{stroke:#b9bec7}
+.s1{fill:#e4521b}.s2{fill:#2a6fdb}.tile{fill:#f5f6f8}.mk{fill:#e4521b}.mkg{stroke:#ffffff;fill:none}.mkf{fill:#ffffff}
+@media (prefers-color-scheme: dark){.bg{fill:#0e1116}.t1{fill:#eef0f3}.t2{fill:#9aa3b0}.grid{stroke:#262b33}
+.base{stroke:#4a525e}.s1{fill:#f55f2b}.s2{fill:#5b93ff}.tile{fill:#171b22}.mk{fill:#f55f2b}}
+</style><rect class="mk" x="0" y="0" width="128" height="128" rx="28.00"/><g class="mkg" stroke-width="11.00" stroke-linecap="round"><ellipse cx="76.00" cy="64.00" rx="24.00" ry="30.00"/><line x1="58.00" y1="94.00" x2="94.00" y2="34.00"/><line x1="18.00" y1="48.00" x2="36.00" y2="48.00"/><line x1="12.00" y1="64.00" x2="36.00" y2="64.00"/><line x1="22.00" y1="80.00" x2="36.00" y2="80.00"/></g></svg>
